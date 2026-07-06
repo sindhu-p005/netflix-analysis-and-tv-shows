@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #141414;
+  color: #FFFFFF;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #181818;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E50914;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B20710;
+}
+
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 40px rgba(229, 9, 20, 0.3);
+}
+
+.btn-primary {
+  @apply bg-netflix-red hover:bg-netflix-red-dark text-white font-semibold py-3 px-6 rounded transition-all duration-300;
+}
+
+.btn-secondary {
+  @apply bg-netflix-light-gray hover:bg-gray-600 text-white font-semibold py-3 px-6 rounded transition-all duration-300;
+}
+
+.kpi-card {
+  @apply bg-netflix-dark-gray border border-netflix-light-gray rounded-lg p-6 transition-all duration-300;
+}
+
+.kpi-card:hover {
+  @apply border-netflix-red shadow-lg;
+  box-shadow: 0 0 20px rgba(229, 9, 20, 0.2);
+}
+
+.chart-container {
+  @apply bg-netflix-dark-gray border border-netflix-light-gray rounded-lg p-6;
+}
+
+.filter-select {
+  @apply bg-netflix-dark-gray border border-netflix-light-gray text-white rounded px-4 py-2 focus:border-netflix-red focus:outline-none transition-colors duration-300;
+}
+
+.search-input {
+  @apply bg-netflix-dark-gray border border-netflix-light-gray text-white rounded px-4 py-2 pl-10 focus:border-netflix-red focus:outline-none transition-colors duration-300 w-full;
+}
+
+.loading-spinner {
+  @apply animate-spin rounded-full h-12 w-12 border-4 border-netflix-light-gray border-t-netflix-red;
+}
+
+@layer components {
+  .nav-link {
+    @apply text-netflix-text-secondary hover:text-white transition-colors duration-300 font-medium px-4 py-2 rounded;
+  }
+
+  .nav-link:hover {
+    @apply bg-netflix-light-gray bg-opacity-50;
+  }
+
+  .nav-link-active {
+    @apply text-netflix-red font-semibold;
+  }
+}
